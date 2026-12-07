@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hernan Caballero — AI-Assisted Full-Stack Builder & SaaS Architect</title>
+    <title>Hernán Caballero — Full-Stack Developer & IA Architect</title>
 </head>
 <body>
-    <h1>👋 ¡Hola! Soy Hernan Caballero</h1>
+    <h1>👋 ¡Hola! Soy Hernán Caballero</h1>
 
     <h2>About Me</h2>
     <p>
-        ¡Hola! 👋 Soy Hernan Caballero<br>
+        ¡Hola! 👋 Soy Hernán Caballero<br>
         👨‍💻 Soy un desarrollador apasionado por crear soluciones innovadoras utilizando tecnologías web e IA.
         Me especializo en el desarrollo de aplicaciones con JavaScript, HTML, CSS, React, Next.js, Node.js, SQL y Python.
         Construyo software funcional en producción que resuelve problemas reales.
@@ -35,7 +35,7 @@
         <li><strong>Stack:</strong> Next.js 14 • Supabase • Stripe • WhatsApp Webhooks</li>
     </ul>
 
-    <h3>SOLOMON — Local AI & OCR Engine</h3>
+    <h3>SOLOMON — Full-Stack Developer & IA</h3>
     <p>
         Sistema local de extracción de documentos (imágenes/PDFs) a JSON estructurado usando modelos multimodales con Ollama.
         Privacidad absoluta, guardrails de seguridad y procesamiento 100% local sin dependencia de cloud.
@@ -83,6 +83,6 @@
     </p>
 
     <hr>
-    <p>© 2026 Hernan Caballero. Construyendo el futuro del software con IA.</p>
+    <p>© 2026 Hernán Caballero. Construyendo el futuro del software con IA.</p>
 </body>
 </html>
