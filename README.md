@@ -10,8 +10,9 @@
 
     <h2>About Me</h2>
     <p>
-        Soy un desarrollador apasionado por crear soluciones innovadoras utilizando tecnologías web y IA.
-        Me especializo en el desarrollo de aplicaciones SaaS, sistemas de automatización y motores de IA locales.
+        ¡Hola! 👋 Soy Hernan Caballero<br>
+        👨‍💻 Soy un desarrollador apasionado por crear soluciones innovadoras utilizando tecnologías web e IA.
+        Me especializo en el desarrollo de aplicaciones con JavaScript, HTML, CSS, React, Next.js, Node.js, SQL y Python.
         Construyo software funcional en producción que resuelve problemas reales.
     </p>
 
@@ -38,11 +39,11 @@
     <p>
         Sistema local de extracción de documentos (imágenes/PDFs) a JSON estructurado usando modelos multimodales con Ollama.
         Privacidad absoluta, guardrails de seguridad y procesamiento 100% local sin dependencia de cloud.
+        Multi-plataforma: macOS, Windows y Linux.
     </p>
     <ul>
         <li><strong>Repositorio:</strong> <a href="https://github.com/H3rC4/SOLOMON" target="_blank">github.com/H3rC4/SOLOMON</a></li>
         <li><strong>Stack:</strong> Python 3.12 • Ollama • qwen2.5vl • Pillow • pypdfium2 • Pydantic</li>
-        <li><strong>Plataformas:</strong> macOS • Windows • Linux</li>
     </ul>
 
     <h3>Artify — Plataforma Colaborativa</h3>
@@ -65,6 +66,20 @@
         <a href="https://discord.com" target="_blank">Discord</a> •
         <a href="https://facebook.com" target="_blank">Facebook</a> •
         <a href="https://linkedin.com/in/hernan-caballero-15b05a255" target="_blank">LinkedIn</a>
+    </p>
+
+    <h2>📊 GitHub Stats</h2>
+    <p>
+        <img src="https://github-readme-stats.vercel.app/api?username=H3rC4&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+        <br/>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=H3rC4&theme=radical&hide_border=false" alt="GitHub Streak"/>
+        <br/>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=H3rC4&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+    </p>
+
+    <h2>🏆 GitHub Trophies</h2>
+    <p>
+        <img src="https://github-profile-trophy.vercel.app/?username=H3rC4&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies"/>
     </p>
 
     <hr>
