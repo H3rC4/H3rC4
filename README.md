@@ -1,14 +1,18 @@
-# Hernán Caballero — Full-Stack Developer & IA Architect
+# Hernán Caballero — Full-Stack Developer & AI Engineer
 
-> 👋 ¡Hola! Soy Hernán Caballero
+## 👋 About Me
 
-## About Me
+Soy Full-Stack Developer especializado en construir productos SaaS y sistemas de IA locales que llegan a producción.
 
-👨‍💻 Soy un desarrollador apasionado por crear soluciones innovadoras utilizando tecnologías web e IA. Me especializo en el desarrollo de aplicaciones con JavaScript, HTML, CSS, React, Next.js, Node.js, SQL y Python. Construyo software funcional en producción que resuelve problemas reales.
+Me enfoco en la intersección entre desarrollo de software, automatización e inteligencia artificial. He lanzado plataformas en producción (SchedAssist), construido motores de OCR con IA 100% locales (SOLOMON) y desarrollado plataformas colaborativas (Artify).
 
-## Objetivo Profesional
+**Filosofía:** código limpio, privacidad por diseño y entrega rápida de valor real.
 
-Mi objetivo es aplicar mi creatividad y habilidades técnicas en el desarrollo de soluciones innovadoras. Destaco en el desarrollo full-stack mientras colaboro en proyectos que impactan positivamente en los usuarios.
+## 🎯 Objetivo Profesional
+
+Diseñar y desplegar productos digitales que resuelvan problemas concretos, aplicando desarrollo full-stack e IA para escalar soluciones de forma eficiente, segura y sostenible.
+
+Busco colaborar en equipos de ingeniería que valuten la calidad de código, la entrega continua y el uso estratégico de la inteligencia artificial.
 
 ## 🚀 Proyectos Destacados
 
